@@ -47,6 +47,20 @@ This intensive **16-week** bootcamp is designed to train developers with complet
 
 > ⚠️ **Important note**: This bootcamp **does NOT grant certifications**. It prepares you with the knowledge and practice needed to **pass GitHub's official exams** on your own. Certifications are issued only by GitHub after passing their exams.
 
+<!-- uso-ia:inicio -->
+## 🤖 AI Use and Academic Integrity
+
+> [!IMPORTANT]
+> **You may use AI, but you must disclose and cite it.** Every submission includes a `USO-IA.md` file,
+> even if you did not use AI. Submissions without it are not graded. Concealing AI use is treated as
+> plagiarism.
+
+- 📜 [AI use policy](docs/uso-de-ia.md) (in Spanish): what to disclose, how to cite it and how it affects grading.
+- 📝 [`USO-IA.md` template](docs/plantillas/USO-IA.md) (in Spanish): copy it into every submission.
+
+This material was developed with the assistance of generative AI. The commit history records the participation of Claude (Anthropic). The bootcamp author is responsible for its content.
+<!-- uso-ia:fin -->
+
 ## 🎯 Certification Preparation
 
 This bootcamp covers 100% of the official syllabus for all 4 GitHub certifications:

@@ -1,5 +1,11 @@
 # Proyecto: Team Sync Simulation
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Descripcion
 
 Simular un entorno de trabajo en equipo donde multiples "desarrolladores" trabajan en el mismo proyecto, realizando push, pull y fetch para mantener sincronizacion, y manejando situaciones de divergencia.

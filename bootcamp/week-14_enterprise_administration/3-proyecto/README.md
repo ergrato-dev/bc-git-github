@@ -1,5 +1,11 @@
 # 🚀 Proyecto de la Semana
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## 📋 Descripción
 
 Este directorio contiene el proyecto integrador de la semana, donde aplicarás todos los conocimientos adquiridos en las lecciones teóricas y ejercicios prácticos.

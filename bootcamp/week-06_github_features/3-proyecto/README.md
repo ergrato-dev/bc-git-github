@@ -1,5 +1,11 @@
 # Proyecto: Open Source Simulation
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Descripcion
 
 Simular el flujo completo de contribucion a un proyecto open source, aplicando todos los conceptos de GitHub Features aprendidos esta semana.

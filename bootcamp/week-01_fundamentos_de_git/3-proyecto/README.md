@@ -1,5 +1,11 @@
 # 🚀 Proyecto Semana 1: Mi Primer Repository Git
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## 📋 Descripción del Proyecto
 
 Crear tu primer repository Git personal aplicando todos los fundamentos aprendidos durante la semana 1. Este proyecto te permitirá demostrar tu comprensión de los conceptos básicos de control de versiones y configuración de Git.

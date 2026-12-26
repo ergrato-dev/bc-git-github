@@ -1,5 +1,11 @@
 # 🚀 Proyecto Semana 07: Pipeline CI Básico para Aplicación Node.js
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## 📋 Descripción General
 
 En este proyecto crearás un **pipeline de Integración Continua (CI) completo** para una aplicación Node.js. Implementarás un workflow de GitHub Actions que automatice el proceso de lint, testing y build, aplicando todas las técnicas aprendidas durante la semana.
